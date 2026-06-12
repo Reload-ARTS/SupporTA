@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (NUNCA commitear)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads locales (en desarrollo)
+uploads/
+
+# Cobertura de tests
+coverage/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / dist (si se agrega en el futuro)
+dist/
+build/
+
+# PM2
+.pm2/
+ecosystem.config.js.bak
